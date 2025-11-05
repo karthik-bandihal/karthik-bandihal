@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there,<br>I am aspiring JAVA full stack developer
+Hi there,<br>I am a aspiring JAVA full stack developer
 
 
 ## 🌐 Socials:
