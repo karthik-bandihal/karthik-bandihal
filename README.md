@@ -1,6 +1,6 @@
 # 💫 About Me:
 Hi there,<br>I am a aspiring JAVA full stack developer
-- 🔭 I’m currently working on E-banking project
+- 🔭 I’m currently working on spring boot projects
 - 🌱 I’m currently learning java spring boot framework
 - 💬 Ask me about ... anything about java
 - 📫 How to reach me: ... bandihalkarthik@gmail.com
