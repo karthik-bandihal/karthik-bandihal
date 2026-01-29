@@ -5,6 +5,7 @@ Hi there,<br>I am a aspiring JAVA full stack developer
 - 💬 Ask me about ... anything about java
 - 📫 How to reach me: ... bandihalkarthik@gmail.com
 <!--- ⚡ fun  fact: ... i want a job-->
+![](https://komarev.com/ghpvc/?username=karthik-bandihal)
 
 
 ## 🌐 Socials:
